@@ -12,7 +12,7 @@
 
 ## Pranajit Das
 
-**GenAI & Data Analytics Student · AWS Cloud Quest Winner · Builder**
+**GenAI & Data Analytics Student · AWS Cloud Project Winner · Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranajit_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranajit-das-64b41b336)
 
